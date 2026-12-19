@@ -1,6 +1,6 @@
 'use strict';
 // Bump VERSION whenever deployed assets change. Cache names are isolated by folder.
-const VERSION='5.1.0';
+const VERSION='5.1.1';
 const PREFIX='tablet-studio:'+self.registration.scope+':';
 const CACHE=PREFIX+VERSION;
 const url=p=>new URL(p,self.registration.scope).href;
